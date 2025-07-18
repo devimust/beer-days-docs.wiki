@@ -1,4 +1,4 @@
-Welcome to the Beer Days documentation
+Welcome to the Beer Days app documentation.
 
 [Privacy Policy](https://github.com/devimust/beer-days-docs/wiki/Privacy-Policy)
 

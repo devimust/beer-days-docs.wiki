@@ -1,7 +1,3 @@
-**Effective Date:** 2025-07-19
-
-**App Name:** Beer Days
-
 ## 1. Introduction
 
 Your privacy is important to us. This Privacy Policy explains how our app handles your information. Our app is designed so that all beer-related data you create or store remains **on your device only** and is **fully under your control**.
@@ -57,12 +53,3 @@ Since your data is stored only on your device, we recommend using your device’
 
 We may update this Privacy Policy from time to time. Any updates will be communicated within the app or in the app store listing.  
 Continued use of the app after updates means you accept the revised terms.
-
-
-## 9. Contact Us
-
-For any questions regarding this Privacy Policy, please contact us at:
-
-**Email:** beerdaysforever@gmail.com
-
-**Developer/Company Name:** Beer Days Team

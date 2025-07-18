@@ -1,5 +1,3 @@
-# Privacy Policy
-
 **Effective Date:** 2025-07-19
 **App Name:** Beer Days
 

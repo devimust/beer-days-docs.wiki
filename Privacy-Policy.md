@@ -64,4 +64,5 @@ Continued use of the app after updates means you accept the revised terms.
 For any questions regarding this Privacy Policy, please contact us at:
 
 **Email:** beerdaysforever@gmail.com
+
 **Developer/Company Name:** Beer Days Team

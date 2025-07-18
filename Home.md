@@ -1,8 +1,8 @@
 Welcome to the Beer Days documentation
 
-[Privacy Policy](ff)
+[Privacy Policy](https://github.com/devimust/beer-days-docs/wiki/Privacy-Policy)
 
-[Terms and Conditions](ff)
+[Terms of Service](https://github.com/devimust/beer-days-docs/wiki/Terms-of-Service)
 
 ## Contact Us
 

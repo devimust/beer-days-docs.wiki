@@ -1,4 +1,5 @@
 **Effective Date:** 2025-07-19
+
 **App Name:** Beer Days
 
 ## 1. Introduction

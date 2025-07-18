@@ -1,6 +1,6 @@
 ## 1. Acceptance of Terms
 
-By downloading, installing, or using **[Your App Name]** ("the App"), you agree to these Terms of Service.  
+By downloading, installing, or using Beer Days ("the App"), you agree to these Terms of Service.  
 If you do not agree, do not use the App.
 
 ## 2. Description of the App
@@ -24,7 +24,7 @@ By using the App, you agree that you will not:
 
 ## 5. Ownership and License
 
-- The App and its contents (excluding your personal data) are owned by **[Your Name or Company]**.  
+- The App and its contents (excluding your personal data) are owned by the Beer Days Team.  
 - You are granted a limited, non-exclusive, non-transferable license to use the App for personal, non-commercial purposes.
 
 ## 6. Disclaimers
@@ -35,7 +35,7 @@ By using the App, you agree that you will not:
 
 ## 7. Limitation of Liability
 
-To the maximum extent permitted by law, **[Your Name or Company]** shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App, including but not limited to data loss, device issues, or misuse of the App.
+To the maximum extent permitted by law, the Beer Days Team shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App, including but not limited to data loss, device issues, or misuse of the App.
 
 ## 8. Termination
 
